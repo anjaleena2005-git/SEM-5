@@ -1,0 +1,38 @@
+.header {
+  position: sticky;
+  top: 0;
+  background-color: #1e3c72; /* Dark Blue */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  z-index: 1000;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+}
+
+/* Logo section (image + text) */
+.header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* space between logo image and text */
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #ffd700; /* Yellow */
+}
+
+.header .logo img {
+  height: 45px; /* adjust as needed */
+  width: auto;
+}
+
+/* Navigation links */
+.header .nav a {
+  margin-left: 25px;
+  color: #ffffff;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.header .nav a:hover {
+  color: #ffb6c1; /* Baby Pink hover */
+}
